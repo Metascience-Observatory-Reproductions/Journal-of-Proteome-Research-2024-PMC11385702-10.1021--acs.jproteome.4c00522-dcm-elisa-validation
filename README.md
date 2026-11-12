@@ -194,7 +194,8 @@ with the published values.
 
 The match was replayed independently and reviewed against the paper's text. The scripts and
 this write-up were prepared with AI assistance (Claude Opus 5.5); `replay.py` fails unless every
-published cell is reproduced.
+cell it reports as reproduced equals the published value, and any published cell that does not
+reproduce is listed under "Not explained".
 
 **Reading it.** A reproduced column shows that the published numbers equal a generator's
 output. It does not show how they got there. There can be innocent explanations, such as a
