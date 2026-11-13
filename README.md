@@ -214,17 +214,17 @@ cover the rest of the reproduction.
 
 | block | where | Python (NumPy) | MATLAB / R | stream positions | values reproduced |
 |---|---|---|---|---|---|
-| F1B1 | pr4c00522_si_005.xlsx [Sheet1], column 'F11R' | `np.random.seed(0)`, then `13 + 4987 * np.random.random_sample(100)` | `rng(0)`, then `13 + 4987 * rand(100, 1)` | 65–99 | 35 of 35 |
-| F1B2 | pr4c00522_si_005.xlsx [Sheet1], column 'DCM' | `np.random.seed(0)`, then `5000 + 5000 * np.random.random_sample(130)` | `rng(0)`, then `5000 + 5000 * rand(130, 1)` | 100–129 | 30 of 30 |
-| F1B3 | pr4c00522_si_005.xlsx [Sheet1], column 'IGFBP7' | `np.random.seed(0)`, then `0.065 + 9.935 * np.random.random_sample(26)` | `rng(0)`, then `0.065 + 9.935 * rand(26, 1)` | 0–25 | 25 of 25 |
-| F1B4 | pr4c00522_si_005.xlsx [Sheet1], column 'DCM' | `np.random.seed(0)`, then `10 + 40 * np.random.random_sample(65)` | `rng(0)`, then `10 + 40 * rand(65, 1)` | 43–64 | 21 of 21 |
-| F1B5 | pr4c00522_si_005.xlsx [Sheet1], column 'DCM' | `np.random.seed(0)`, then `750 + 750 * np.random.random_sample(183)` | `rng(0)`, then `750 + 750 * rand(183, 1)` | 165–182 | 17 of 17 |
-| F1B6 | pr4c00522_si_005.xlsx [Sheet1], column 'CHI3L1' | `np.random.seed(0)`, then `6.14 + 743.86 * np.random.random_sample(146)` | `rng(0)`, then `6.14 + 743.86 * rand(146, 1)` | 130–145 | 16 of 16 |
-| F1B7 | pr4c00522_si_005.xlsx [Sheet1], column 'Plaur' | `np.random.seed(0)`, then `16.38 + 1983.62 * np.random.random_sample(208)` | `rng(0)`, then `16.38 + 1983.62 * rand(208, 1)` | 195–207 | 13 of 13 |
-| F1B8 | pr4c00522_si_005.xlsx [Sheet1], column 'DCM' | `np.random.seed(0)`, then `750 + 750 * np.random.random_sample(195)` | `rng(0)`, then `750 + 750 * rand(195, 1)` | 184–194 | 11 of 11 |
-| F1B9 | pr4c00522_si_005.xlsx [Sheet1], column 'DCM' | `np.random.seed(0)`, then `2000 + 2000 * np.random.random_sample(255)` | `rng(0)`, then `2000 + 2000 * rand(255, 1)` | 244–254 | 11 of 11 |
-| F1B10 | pr4c00522_si_005.xlsx [Sheet1], column 'CHI3L1' | `np.random.seed(0)`, then `6.14 + 743.86 * np.random.random_sample(156)` | `rng(0)`, then `6.14 + 743.86 * rand(156, 1)` | 147–155 | 9 of 9 |
-| F1B11 | pr4c00522_si_005.xlsx [Sheet1], column 'Plaur' | `np.random.seed(0)`, then `16.38 + 1983.62 * np.random.random_sample(226)` | `rng(0)`, then `16.38 + 1983.62 * rand(226, 1)` | 217–225 | 9 of 9 |
+| F1B1 | pr4c00522_si_005.xlsx [Sheet1], column 'F11R' | `np.random.seed(0)`, then `13 + 4987 * np.random.random_sample(100)` | — | 65–99 | 35 of 35 |
+| F1B2 | pr4c00522_si_005.xlsx [Sheet1], column 'DCM' | `np.random.seed(0)`, then `5000 + 5000 * np.random.random_sample(130)` | — | 100–129 | 30 of 30 |
+| F1B3 | pr4c00522_si_005.xlsx [Sheet1], column 'IGFBP7' | `np.random.seed(0)`, then `0.065 + 9.935 * np.random.random_sample(26)` | — | 0–25 | 25 of 25 |
+| F1B4 | pr4c00522_si_005.xlsx [Sheet1], column 'DCM' | `np.random.seed(0)`, then `10 + 40 * np.random.random_sample(65)` | — | 43–64 | 21 of 21 |
+| F1B5 | pr4c00522_si_005.xlsx [Sheet1], column 'DCM' | `np.random.seed(0)`, then `750 + 750 * np.random.random_sample(183)` | — | 165–182 | 17 of 17 |
+| F1B6 | pr4c00522_si_005.xlsx [Sheet1], column 'CHI3L1' | `np.random.seed(0)`, then `6.14 + 743.86 * np.random.random_sample(146)` | — | 130–145 | 16 of 16 |
+| F1B7 | pr4c00522_si_005.xlsx [Sheet1], column 'Plaur' | `np.random.seed(0)`, then `16.38 + 1983.62 * np.random.random_sample(208)` | — | 195–207 | 13 of 13 |
+| F1B8 | pr4c00522_si_005.xlsx [Sheet1], column 'DCM' | `np.random.seed(0)`, then `750 + 750 * np.random.random_sample(195)` | — | 184–194 | 11 of 11 |
+| F1B9 | pr4c00522_si_005.xlsx [Sheet1], column 'DCM' | `np.random.seed(0)`, then `2000 + 2000 * np.random.random_sample(255)` | — | 244–254 | 11 of 11 |
+| F1B10 | pr4c00522_si_005.xlsx [Sheet1], column 'CHI3L1' | `np.random.seed(0)`, then `6.14 + 743.86 * np.random.random_sample(156)` | — | 147–155 | 9 of 9 |
+| F1B11 | pr4c00522_si_005.xlsx [Sheet1], column 'Plaur' | `np.random.seed(0)`, then `16.38 + 1983.62 * np.random.random_sample(226)` | — | 217–225 | 9 of 9 |
 | F2B1 | pr4c00522_si_005.xlsx [Sheet1], column 'SPP1' | `np.random.seed(42)`, then `np.random.normal(50, 15, 35)` | — | 0–34 | 35 of 35 |
 | F2B2 | pr4c00522_si_005.xlsx [Sheet1], column 'DCM' | `np.random.seed(42)`, then `np.random.normal(100, 20, 65)` | — | 35–64 | 30 of 30 |
 
