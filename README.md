@@ -25,6 +25,10 @@ with Heart Failure." *Journal of Proteome Research* 2024; 23(9): 4139–4150.
 [doi:10.1021/acs.jproteome.4c00522](https://doi.org/10.1021/acs.jproteome.4c00522) ·
 [Europe PMC](https://europepmc.org/article/PMC/PMC11385702).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 `pr4c00522_si_005.xlsx` (Table S5), Sheet1. It has protein names in row 1, `CON` / `DCM` in row 2
@@ -260,7 +264,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgments). "This work was supported by grants from National Natural Science Foundation of China (81873486), the Science and Technology Development Program of Jiangsu Province-Clinical Frontier Technology (BE2022754), Clinical Medicine Expert Team (Class A) of Jinji Lake Health Talents Program of Suzhou Industrial Park(SZYQTD202102), Suzhou Key Discipline for Medicine(SZXK202129), Demonstration of Scientific and Technological Innovation Project (SKY2021002), Suzhou Dedicated Project on Diagnosis and Treatment Technology of Major Diseases(LCZX202132), Research on Collaborative Innovation of medical engineering combination(SZM2021014), Research on Collaborative Innovation of medical engineering combination(SZM2022003), Suzhou Key Laboratory of Diagnosis and Treatment of Panvascular Diseases(SZS2023021)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
